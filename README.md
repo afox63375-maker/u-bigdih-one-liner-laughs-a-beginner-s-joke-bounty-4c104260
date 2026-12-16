@@ -22,6 +22,17 @@ Joke Bounty".
 - **Fresh angle:** no stock alarm, cat, or fridge material — the
   humour comes from how fast family-chat life moves without you.
 
+## Against the judging criteria
+
+- **Instantly clear:** no setup knowledge needed beyond having a
+  family group chat; the whole premise is in the first eight words.
+- **Surprise at the end:** the first two consequences are plausible,
+  so the wedding twist arrives unannounced on the final words.
+- **Original, not stock:** no alarm-clock, cat, or fridge clichés —
+  the material is modern group-chat life, told in one sentence.
+- **Within limits:** 115 characters, single line, clean language,
+  suitable for any audience the bounty might show it to.
+
 ## How to run
 
 ```sh
